@@ -1,0 +1,25 @@
+Features
+Add new appointments.
+Generate unique appointment IDs.
+Store person name, date, time, location, and purpose.
+View all appointments.
+Search appointments by name or purpose.
+View appointments by date.
+Update appointment status.
+Delete appointments.
+Display upcoming appointments.
+Generate appointment summaries.
+
+1. Folder structure:
+Personal_Appointment_Scheduler/
+│
+├── main.py
+├── appointment_manager.py
+├── storage.py
+├── reports.py
+├── requirements.txt
+├── .gitignore
+├── README.md
+│
+└── data/
+    └── appointments.json
